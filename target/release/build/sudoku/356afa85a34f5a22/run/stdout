@@ -1,0 +1,2 @@
+cargo:rerun-if-changed=build.rs
+cargo:rustc-link-arg-bins=D:\Projects\Testing antigravity\target\release\build\sudoku/356afa85a34f5a22\out\sudoku_res.o

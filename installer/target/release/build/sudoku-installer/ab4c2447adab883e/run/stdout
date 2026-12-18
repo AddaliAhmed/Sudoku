@@ -1,0 +1,4 @@
+cargo:rerun-if-changed=build.rs
+cargo:rerun-if-changed=../assets/sudoku.ico
+cargo:rerun-if-changed=../target/release/sudoku.exe
+cargo:rustc-link-arg-bins=D:\Projects\Testing antigravity\installer\target\release\build\sudoku-installer/ab4c2447adab883e\out\installer_res.o
